@@ -2,7 +2,7 @@
 # Dockerfile: robinmoser/nextcloud
 # ++++++++++++++++++++++++++++++++++++++
 
-FROM nextcloud:34.0.6
+FROM nextcloud:34.0.7
 LABEL maintainer="Robin Moser"
 
 # Install dependencies for preview generation
